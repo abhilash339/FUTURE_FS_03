@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Spice Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+
+            <img
+                src="images/logo.png"
+                alt="Logo"
+                width="50">
+
+            Royal Spice Restaurant
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li>
+                    <a href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#menu">
+                        Menu
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#reviews">
+                        Reviews
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#cart">
+                        🛒 Cart
+                        (
+                        <span id="item-count">0</span>
+                        )
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#payment">
+                        Payment
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section
+        id="home"
+        class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Welcome To Royal Spice Restaurant
+            </h1>
+
+            <p>
+                Delicious Food Delivered Fast To Your Doorstep
+            </p>
+
+            <a
+                href="#menu"
+                class="btn">
+
+                Order Now
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+<section id="about">
+
+    <h2>About Us</h2>
+
+    <div class="about-container">
+
+        <img src="images/about.jpg" alt="Restaurant">
+
+        <div class="about-content">
+
+            <h3>Welcome To Royal Spice Restaurant</h3>
+
+            <p>
+                Royal Spice Restaurant is a premium dining destination
+                dedicated to serving delicious, hygienic, and high-quality food.
+                Our chefs prepare every dish using fresh ingredients,
+                authentic recipes, and modern cooking techniques to deliver
+                an unforgettable dining experience.
+            </p>
+
+            <p>
+                We offer a wide range of vegetarian and non-vegetarian dishes,
+                including starters, biryanis, desserts, and beverages.
+                Our mission is to provide excellent food, exceptional service,
+                and complete customer satisfaction.
+            </p>
+
+            <div class="about-features">
+
+                <div class="feature-card">
+                    🍽️
+                    <h4> Menu Items</h4>
+                    <p>Delicious variety of food options.</p>
+                </div>
+
+
+                <div class="feature-card">
+                    ⭐
+                    <h4>9.8 Customer Rating</h4>
+                    <p>Trusted by thousands of happy customers.</p>
+                </div>
+
+                <div class="feature-card">
+                    🏆
+                    <h4>Premium Quality</h4>
+                    <p>Fresh ingredients and hygienic preparation.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    
+    <!-- Menu -->
+     
+<section id="menu">
+
+    <h2>Our Menu</h2>
+
+    <!-- VEG STARTERS -->
+    <h3>🍃 Veg Starters</h3>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <img src="images/paneertikka.jpg" alt="Paneer Tikka">
+            <h3>Paneer Tikka</h3>
+            <p>₹160</p>
+            <button onclick="addToCart('Paneer Tikka',160)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="images/vegmanchuria.jpg" alt="Veg Manchuria">
+            <h3>Veg Manchuria</h3>
+            <p>₹140</p>
+            <button onclick="addToCart('Veg Manchuria',140)">
+                Add To Cart
+            </button>
+        </div>
+
+    </div>
+
+    <!-- VEG BIRYANIS -->
+    <h3>🍚 Veg Biryanis</h3>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <img src="images/vegbiryani.jpg" alt="Veg Biryani">
+            <h3>Veg Biryani</h3>
+            <p>₹180</p>
+            <button onclick="addToCart('Veg Biryani',180)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="images/paneerbiryani.jpg" alt="Paneer Biryani">
+            <h3>Paneer Biryani</h3>
+            <p>₹220</p>
+            <button onclick="addToCart('Paneer Biryani',220)">
+                Add To Cart
+            </button>
+        </div>
+
+    </div>
+
+    <!-- NON VEG STARTERS -->
+    <h3>🍗 Non-Veg Starters</h3>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <img src="images/chicken65.jpg" alt="Chicken 65">
+            <h3>Chicken 65</h3>
+            <p>₹220</p>
+            <button onclick="addToCart('Chicken 65',220)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="images/chickenlollipop.jpg" alt="Chicken Lollipop">
+            <h3>Chicken Lollipop</h3>
+            <p>₹240</p>
+            <button onclick="addToCart('Chicken Lollipop',240)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="images/fishfry.jpg" alt="Fish Fry">
+            <h3>Fish Fry</h3>
+            <p>₹280</p>
+            <button onclick="addToCart('Fish Fry',280)">
+                Add To Cart
+            </button>
+        </div>
+
+    </div>
+
+    <!-- NON VEG BIRYANIS -->
+    <h3>🍖 Non-Veg Biryanis</h3>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <img src="images/chickenbiryani.jpg" alt="Chicken Biryani">
+            <h3>Chicken Biryani</h3>
+            <p>₹250</p>
+            <button onclick="addToCart('Chicken Biryani',250)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="images/muttonbiryani.jpg" alt="Mutton Biryani">
+            <h3>Mutton Biryani</h3>
+            <p>₹320</p>
+            <button onclick="addToCart('Mutton Biryani',320)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="images/fishbiryani.jpg" alt="Fish Biryani">
+            <h3>Fish Biryani</h3>
+            <p>₹290</p>
+            <button onclick="addToCart('Fish Biryani',290)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="images/eggbiryani.jpg" alt="Egg Biryani">
+            <h3>Egg Biryani</h3>
+            <p>₹180</p>
+            <button onclick="addToCart('Egg Biryani',180)">
+                Add To Cart
+            </button>
+        </div>
+
+    </div>
+
+    <!-- FAMILY PACKS -->
+    <h3>👨‍👩‍👧‍👦 Family Packs</h3>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <h3>Family Chicken Biryani</h3>
+            <p>₹799</p>
+            <button onclick="addToCart('Family Chicken Biryani',799)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Family Mutton Biryani</h3>
+            <p>₹899</p>
+            <button onclick="addToCart('Family Mutton Biryani',899)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Jumbo Chicken Biryani</h3>
+            <p>₹1099</p>
+            <button onclick="addToCart('Jumbo Chicken Biryani',1099)">
+                Add To Cart
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Jumbo Mutton Biryani</h3>
+            <p>₹1199</p>
+            <button onclick="addToCart('Jumbo Mutton Biryani',1199)">
+                Add To Cart
+            </button>
+        </div>
+
+    </div>
+
+ <!-- DESSERTS -->
+<h3>🍨 Desserts</h3>
+
+<div class="menu-container">
+
+    <div class="card">
+        <img src="images/icecream.jpg" alt="Ice Cream">
+        <h3>Ice Cream</h3>
+        <p>₹50</p>
+        <button onclick="addToCart('Ice Cream',50)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="images/gulabjamun.jpg" alt="Gulab Jamun">
+        <h3>Gulab Jamun</h3>
+        <p>₹80</p>
+        <button onclick="addToCart('Gulab Jamun',80)">
+            Add To Cart
+        </button>
+    </div>
+
+</div>
+
+ <!-- BEVERAGES -->
+<h3>🥤 Beverages</h3>
+
+<div class="menu-container">
+
+    <div class="card">
+        <img src="images/softdrinks.jpg" alt="Soft Drinks">
+        <h3>Soft Drinks</h3>
+        <p>₹40</p>
+        <button onclick="addToCart('Soft Drinks',40)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="images/milkshake.jpg" alt="Milkshakes">
+        <h3>Milkshakes</h3>
+        <p>₹90</p>
+        <button onclick="addToCart('Milkshakes',90)">
+            Add To Cart
+        </button>
+    </div>
+
+</div>
+
+    <!-- Reviews -->
+
+    <section id="reviews">
+
+        <h2>Customer Reviews</h2>
+
+        <div class="review-box">
+
+            <h3>⭐⭐⭐⭐⭐</h3>
+
+            <p>
+                Excellent food and quick delivery.
+            </p>
+
+        </div>
+
+        <div class="review-box">
+
+            <h3>⭐⭐⭐⭐⭐</h3>
+
+            <p>
+                Best restaurant experience and tasty food.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Cart -->
+
+    <section id="cart">
+
+        <h2>
+            Shopping Cart
+        </h2>
+
+        <div class="cart-summary">
+
+            <h3>
+                Total Items :
+                <span id="cart-count">0</span>
+            </h3>
+
+            <ul id="cart-items"></ul>
+
+            <h3>
+                Total Amount :
+                ₹<span id="total">0</span>
+            </h3>
+
+        </div>
+
+        <br>
+
+        <button onclick="showPayment()">
+
+            Proceed To Payment
+
+        </button>
+
+    </section>
+
+    <!-- Payment -->
+
+    <section
+        id="payment"
+        style="display:none;">
+
+        <h2>
+            Payment
+        </h2>
+
+        <h3>
+Amount To Pay :
+₹<span id="paymentAmount">0</span>
+</h3>
+
+        <img
+            src="images/paymentqr.jpeg"
+            class="qr"
+            alt="QR Code">
+
+        <h3>
+            UPI ID
+        </h3>
+
+        <p>
+            royalspice@upi
+        </p>
+
+        <br>
+
+        <button onclick="generateReceipt()">
+
+            Payment Completed
+
+        </button>
+
+    </section>
+
+    <!-- Receipt -->
+
+    <section
+        id="receipt"
+        style="display:none;">
+
+        <h2>
+            Receipt
+        </h2>
+
+        <div id="receipt-content">
+
+            <p>
+                Receipt will appear here
+            </p>
+
+        </div>
+
+        <br>
+
+        <button onclick="printReceipt()">
+
+            Print Receipt
+
+        </button>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>
+            Contact Us
+        </h2>
+
+        <div class="contact-info">
+
+            <h3>
+                Royal Spice Restaurant
+            </h3>
+
+            <p>📞 Phone: +91 9876543210</p>
+
+            <p>💬 WhatsApp: +91 9876543210</p>
+
+            <p>📸 Instagram: @royalspice_restaurant</p>
+
+            <p>📧 Email: royalspice@gmail.com</p>
+
+            <p>📍 Address: Hyderabad, Telangana</p>
+
+            <p>🕒 Timings: 10:00 AM - 11:00 PM</p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Royal Spice Restaurant |
+            All Rights Reserved
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
